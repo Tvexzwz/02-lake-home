@@ -1,0 +1,127 @@
+﻿@charset "utf-8";
+
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: 
+   Date:   
+   
+   Filename: lake_styles.css
+
+*/
+
+@font-face {
+font-family: 'cac_champagne';
+src: url('cac_champagne.woff') format('woff');
+}
+
+body {
+   background-color: rgb(203,204,135);
+   #leftcol {
+      .title {
+         font-family: cac_champagne;
+         font-size: 50px;
+         line-height: 0;
+      }
+      color: white;
+      background-color: rgb(27, 28, 20);
+      .notes {
+         .Tnotes {
+            text-align: center;
+         }
+         a {
+            color: rgb(247, 124, 174);
+         }
+         background-color: rgb(227,162,142);
+         ul {
+            list-style-type: circle;
+         }
+      }
+      .events {
+         .Tevents {
+            text-align: center;
+         }
+         background-color: rgb(209,186,119);
+      }
+   }
+   #rightcol {
+      color: rgb(132,98,137);
+      background-color: rgb(88,45,90);
+      a {
+         color: rgba(255, 255, 255, 0.2);
+         text-decoration: none;
+         font-weight: 600;
+      }
+      .T2 {
+         font-family: cac_champagne;
+         font-size: 30px;
+         line-height: 10px;
+         color: rgba(255, 255, 255, 0.7);
+      }
+      blockquote {
+         color: rgb(195,131,214);
+      }
+      blockquote::before {
+         content: "“";
+         font-size: 1.5em;
+         color: rgba(195, 131, 214, 0.7);
+      }
+      blockquote::after {
+         content: "”";
+         font-size: 1.5em;
+         color: rgba(195, 131, 214, 0.7);
+      }
+      ul {
+            list-style-type: none;
+      }
+   }
+}
+
+header {
+   a {
+      color: rgba(255, 255, 255, 0.5);
+      text-decoration: none;
+      font-weight: 600;
+   }
+   background-color: rgb(120,74,126);
+}
+
+footer {
+   color: white;
+   background-color: rgb(77,70,78);
+}
+
+body {
+    position: relative;
+}
+
+body::before {
+   content: '';
+   position: absolute;
+   top: 0;
+   bottom: 0;
+   left: 0;
+   width: 70%;
+   background-color: rgb(27, 28, 20);
+   z-index: -1;
+}
+
+body::after {
+   content: '';
+   position: absolute;
+   top: 0;
+   bottom: 0;
+   left: 70%;
+   width: 30%;
+   background-color: rgb(88,45,90);
+   z-index: -1;
+}
+
+#leftcol, #rightcol {
+   background-color: transparent;
+   position: relative;
+   z-index: 1;
+}
